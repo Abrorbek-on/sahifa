@@ -1,0 +1,148 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.nav-ul {
+    display: flex;
+    gap: 25px;
+    color: dimgray;
+}
+
+.nav-ul li {
+    list-style: none;
+    font-size: 15px;
+    text-transform: uppercase;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.main-section {
+    display: flex;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.left-content {
+    flex: 2;
+}
+
+.main-div {
+    display: flex;
+    gap: 120px;
+}
+
+.left-content .main-img {
+    width: 100%;
+}
+
+.left-content h2 {
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+.left-content p {
+    margin: 20px 0;
+    color: #555;
+    font-size: 16px;
+}
+
+.left-content button {
+    padding: 10px 20px;
+    background-color: #f15e50;
+    color: black;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.yon-div {
+    background-color: #00001a;
+    padding: 20px;
+    height: 405px;
+    width: 30%;
+    color: white;
+    margin-right: 43px;
+}
+
+.yon-p {
+    color: #e9ab53;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.yon-ichidagi-p {
+    margin-bottom: 20px;
+}
+
+.yon-ichidagi-p h4 {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: white;
+    margin-top: 10%;
+}
+
+.yon-ichidagi-p p {
+    color: #ccc;
+    font-size: 14px;
+}
+
+hr {
+    border: 0.5px solid #3a3a3a;
+}
+
+.low-container {
+    margin-top: 3%;
+    display: flex;
+    gap: 66px;
+
+}
+
+.low-img1 {
+    display: flex;
+    align-items: center;
+}
+
+.low-img {
+    width: 90px;
+    height: 120px;
+    margin-right: 20px;
+}
+
+.low-text {
+    font-size: 10px;
+}
+
+.low-text h1 {
+    max-width: 300px;
+}
+
+.low-h1 {
+    margin: 0;
+    font-size: 15px;
+}
+
+.low-text p {
+    margin: 5px 0 0 0;
+}
+
+.low-number {
+    color: rgb(255, 77, 0);
+    font-size: 20px;
+}
